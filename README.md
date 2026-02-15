@@ -22,7 +22,9 @@ Docker for container build and packaging
 
 ### Build Docker Images
 
+
 docker build -t osatuyi090.azurecr.io/frontend:v1
+
 docker build -t osatuyi090.azurecr.io/backend:v2
 
 Built images
@@ -31,7 +33,9 @@ Built images
 
 ## Push Images to Azure Container Registry
 
+
 docker build -t osatuyi090.azurecr.io/frontend:v1
+
 docker build -t osatuyi090.azurecr.io/backend:v2
 
 Images in ACR
